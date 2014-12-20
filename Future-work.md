@@ -13,7 +13,7 @@ The final string should be like this:
 
       {
         let s = newImageSource(...);     
-        newImageSourcePixels(s, ...); 
+        newImageSourcePixels(s, ...);    
         newImageSourcePixels(s, ...);
       }
 4. Test with a modern gcc, say 4.8.
