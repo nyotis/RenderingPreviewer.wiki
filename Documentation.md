@@ -58,8 +58,4 @@ and gets truncated to
 
 `kick -sl -dw -dp -rg 433 472 47 525`
 
-Note that in the upcoming release v.1.1 RGBA will be the only visible channel. 
-
-#### Development History
-
-_lightsPreview_ v. 1.0 was developed over a period of 9 weeks (03/03 - 13/05 2014) for [BlueBolt](http://www.blue-bolt.com/).
+Note that in the upcoming release v.1.1 RGBA will be the only visible channel.
