@@ -5,7 +5,7 @@ _lightsPreview_ allows the artist to launch Arnold renders from Maya directly in
 
 _lightsPreview_ needs one Maya scene (in .mb or .ma file format) containing multiple [AOV](https://support.solidangle.com/display/AFMUG/AOVs) channels organised in layers. The internal output driver internally converts all layers to RGBA and re-arranges them so that the RGBA layer comes first. When a render via _lightsPreview_ is executed, an RV session containing the on-going render opens up. The session remains open while Maya is active so that each successive kick -triggered either through Maya or directly from RV- is merged into the existing session.
 
-I used RV’s [Network Protocol](http://www.tweaksoftware.com/static/documentation/rv/current/html/rv_reference.html#Chapter_13_Network_Communication) for communication Arnold over a socket. The mechanism is designed to function like a “chat” client and allows one to send pixels to a running RV session as they are rendered via Arnold. Once a connection is established, messages can be sent and received including arbitrary binary data.  
+I used RV’s [Network Protocol](http://www.tweaksoftware.com/static/documentation/rv/current/html/rv_reference.html#Chapter_13_Network_Communication) for communicating with Arnold over a socket. The mechanism is designed to function like a “chat” client and allows one to send pixels to a running RV session as they are rendered via Arnold. Once a connection is established, messages can be sent and received including arbitrary binary data.  
 Note that two different ports are used: one for the Arnold-to-RV via the BB_RV_Driver and one for the RV-to-Maya. This way we have control over data in case Maya crashes. The ports are initialized with two default values that are configurable.
 
 
